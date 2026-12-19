@@ -1,5 +1,7 @@
 # Which star is pulsing? · TIC 322895859
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25432760.svg)](https://doi.org/10.5281/zenodo.25432760) · [Zenodo preprint · v1.3](https://zenodo.org/records/25432760)
+
 **When these two stars take turns eclipsing each other, a different pulse fades each time.** Seven sectors of TESS observations suggest that both stars in this 7.35-day binary pulsate.
 
 [Read the preliminary report (16 pages)](TIC-322895859-v1.3.pdf) · [Eclipse comparison](assignment.png) · [Timing forecast](forecast.png)
@@ -30,4 +32,4 @@ I directed this AI-assisted archival project. AI agents developed and ran the an
 
 Written feedback through GitHub Issues is welcome. Could a single pulsator reproduce the reciprocal eclipse signals? Which observations would best explain the primary timing offset?
 
-The report credits the original surveys and prior studies. Data sources include [NASA TESS via MAST](https://archive.stsci.edu/missions-and-data/tess/), the [MIT Quick-Look Pipeline](https://doi.org/10.17909/t9-r086-e880) and [ESA Gaia and DPAC](https://gea.esac.esa.int/archive/documentation/GDR4/). Please cite the report version and relevant original work. Rights in the manuscript and figures are reserved where applicable. Third-party rights remain with their respective holders.
+The report credits the original surveys and prior studies. Data sources include [NASA TESS via MAST](https://archive.stsci.edu/missions-and-data/tess/), the [MIT Quick-Look Pipeline](https://doi.org/10.17909/t9-r086-e880) and [ESA Gaia and DPAC](https://gea.esac.esa.int/archive/documentation/GDR4/). Please cite [the v1.3 preprint](https://doi.org/10.5281/zenodo.25432760) and relevant original work. Rights in the manuscript and figures are reserved where applicable. Third-party rights remain with their respective holders.
