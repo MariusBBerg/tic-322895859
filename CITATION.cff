@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the preliminary report and credit the original survey teams."
+title: "Evidence for pulsations on both stars of the eclipsing binary TIC 322895859 and a test of its three-body orbit"
+authors:
+  - family-names: "MariusBBerg"
+    website: "https://github.com/MariusBBerg"
+version: "1.3"
+preferred-citation:
+  type: report
+  authors:
+    - family-names: "MariusBBerg"
+  title: "Evidence for pulsations on both stars of the eclipsing binary TIC 322895859 and a test of its three-body orbit"
+  institution:
+    name: "Second Light"
+  year: 2026
+  version: "1.3"
